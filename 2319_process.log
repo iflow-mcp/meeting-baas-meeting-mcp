@@ -1,0 +1,3 @@
+[Fri Jan 30 03:27:15 UTC 2026] [START] 开始处理项目 meeting-baas-meeting-mcp
+[Fri Jan 30 03:27:44 UTC 2026] [INFO] 项目分析完成: nodejs项目, 使用fastmcp框架, 支持stdio和SSE协议
+[Fri Jan 30 03:30:37 UTC 2026] [SUCCESS] 本地测试成功，获取到29个工具，环境变量: MCP_FROM_CLAUDE=true, MEETING_BAAS_API_KEY=test_key

@@ -1,9 +1,12 @@
 {
-  "name": "meetingbaas-mcp",
+  "name": "@iflow-mcp/meeting-baas-meeting-mcp",
   "version": "1.0.0",
   "description": "MCP server for Meeting BaaS API",
   "type": "module",
   "main": "dist/index.js",
+  "bin": {
+    "iflow-mcp-meeting-baas-meeting-mcp": "dist/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "npm run build && node dist/index.js",
